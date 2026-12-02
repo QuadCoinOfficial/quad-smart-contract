@@ -79,6 +79,28 @@ Source-code licensing information will be documented following verification of t
 - Website: https://www.thequadcoin.com/
 - Email: contact@thequadcoin.com
 
+
+
+## Smart Contract Technical Verification Report
+
+The official Quad Coin Smart Contract Technical Verification Report Rev.00 was published on 2 December 2026.
+
+### Technical Verification Results
+
+| Verification Item | Result |
+|---|---|
+| Document Reference | QC-TVR-001 |
+| Revision | Rev.00 |
+| Blockchain | Base Mainnet |
+| Solidity Compiler | 0.8.20 |
+| OpenZeppelin Version | 5.0.2 |
+| Runtime Bytecode Length | 3,634 bytes |
+| Runtime Bytecode Comparison | PASS - Exact Match |
+| Token Supply | 1,000,000 QUAD |
+
+[View the Official Smart Contract Technical Verification Report Rev.00 (PDF)](./Quad_Coin_Smart_Contract_Technical_Verification_Report_Rev00.pdf)
+
+This report supports public transparency and technical verification of the deployed Quad Coin smart contract. It does not constitute an independent security audit, third-party certification, or guarantee of investment safety.
 ## Disclaimer
 
 Quad Coin is an early-stage digital asset project. Future features and development milestones are subject to change.
