@@ -5,10 +5,21 @@
   },
   "outputSelection": {
     "*": {
+      "": [
+        "ast"
+      ],
       "*": [
+        "abi",
+        "metadata",
+        "devdoc",
+        "userdoc",
+        "storageLayout",
+        "evm.legacyAssembly",
         "evm.bytecode",
         "evm.deployedBytecode",
-        "abi"
+        "evm.methodIdentifiers",
+        "evm.gasEstimates",
+        "evm.assembly"
       ]
     }
   },
